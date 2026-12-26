@@ -1,0 +1,265 @@
+[
+  {
+    "n": 1,
+    "t": 0,
+    "type": "handoff",
+    "from": "you",
+    "to": "planner",
+    "detail": "Brand: Cult.fit"
+  },
+  {
+    "n": 2,
+    "t": 0.7,
+    "type": "llm_call",
+    "agent": "planner",
+    "model": "openai/gpt-oss-20b",
+    "tokensIn": 264,
+    "tokensOut": 154,
+    "seconds": 0.7
+  },
+  {
+    "n": 3,
+    "t": 0.7,
+    "type": "plan",
+    "agent": "planner",
+    "detail": "How the rising trend of mindful fitness is reshaping home workout routines in 2024"
+  },
+  {
+    "n": 4,
+    "t": 0.7,
+    "type": "handoff",
+    "from": "planner",
+    "to": "researcher",
+    "detail": "3 research questions"
+  },
+  {
+    "n": 5,
+    "t": 1.2,
+    "type": "llm_call",
+    "agent": "researcher",
+    "model": "openai/gpt-oss-120b",
+    "tokensIn": 362,
+    "tokensOut": 47,
+    "seconds": 0.5
+  },
+  {
+    "n": 6,
+    "t": 3.3,
+    "type": "tool_call",
+    "agent": "researcher",
+    "tool": "web_search",
+    "input": "2024 mindful fitness growth study report mindful fitness home workout trends 2024",
+    "output": "4 results",
+    "sourceIds": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "seconds": 2
+  },
+  {
+    "n": 7,
+    "t": 3.8,
+    "type": "llm_call",
+    "agent": "researcher",
+    "model": "openai/gpt-oss-120b",
+    "tokensIn": 874,
+    "tokensOut": 32,
+    "seconds": 0.5
+  },
+  {
+    "n": 8,
+    "t": 4.7,
+    "type": "tool_call",
+    "agent": "researcher",
+    "tool": "web_search",
+    "input": "cult.fit mindful fitness app 2024 launch",
+    "output": "4 results",
+    "sourceIds": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "seconds": 0.9
+  },
+  {
+    "n": 9,
+    "t": 5.1,
+    "type": "llm_call",
+    "agent": "researcher",
+    "model": "openai/gpt-oss-120b",
+    "tokensIn": 1353,
+    "tokensOut": 61,
+    "seconds": 0.4
+  },
+  {
+    "n": 10,
+    "t": 6,
+    "type": "tool_call",
+    "agent": "researcher",
+    "tool": "web_search",
+    "input": "mindful fitness market size 2024 report",
+    "output": "4 results",
+    "sourceIds": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "seconds": 0.9
+  },
+  {
+    "n": 11,
+    "t": 6.9,
+    "type": "llm_call",
+    "agent": "researcher",
+    "model": "openai/gpt-oss-120b",
+    "tokensIn": 1909,
+    "tokensOut": 46,
+    "seconds": 0.8
+  },
+  {
+    "n": 12,
+    "t": 8.2,
+    "type": "tool_call",
+    "agent": "researcher",
+    "tool": "web_search",
+    "input": "2024 home workout device with mindfulness feature launch",
+    "output": "4 results",
+    "sourceIds": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "seconds": 1.4
+  },
+  {
+    "n": 13,
+    "t": 9.2,
+    "type": "llm_call",
+    "agent": "researcher",
+    "model": "openai/gpt-oss-120b",
+    "tokensIn": 2340,
+    "tokensOut": 432,
+    "seconds": 1
+  },
+  {
+    "n": 14,
+    "t": 9.2,
+    "type": "findings",
+    "agent": "researcher",
+    "detail": "8 facts from 8 sources"
+  },
+  {
+    "n": 15,
+    "t": 9.2,
+    "type": "handoff",
+    "from": "researcher",
+    "to": "writer",
+    "detail": "8 facts and the plan"
+  },
+  {
+    "n": 16,
+    "t": 11.4,
+    "type": "llm_call",
+    "agent": "writer",
+    "model": "openai/gpt-oss-120b",
+    "tokensIn": 813,
+    "tokensOut": 1332,
+    "seconds": 2.2
+  },
+  {
+    "n": 17,
+    "t": 11.4,
+    "type": "draft",
+    "agent": "writer",
+    "detail": "Draft written: blog \"Mindful Fitness: Transforming Home Workouts\", 3 social posts, newsletter"
+  },
+  {
+    "n": 18,
+    "t": 11.4,
+    "type": "handoff",
+    "from": "writer",
+    "to": "reviewer",
+    "detail": "The draft and the sources"
+  },
+  {
+    "n": 19,
+    "t": 12.4,
+    "type": "llm_call",
+    "agent": "reviewer",
+    "model": "openai/gpt-oss-20b",
+    "tokensIn": 1744,
+    "tokensOut": 442,
+    "seconds": 1
+  },
+  {
+    "n": 20,
+    "t": 12.4,
+    "type": "review_catch",
+    "agent": "code check",
+    "piece": "newsletter",
+    "problem": "no_source",
+    "detail": "A recent study valued the global Mindfulness Training market at $536 million and expects it to double, reflecting a surge in demand for mental‑physical integration."
+  },
+  {
+    "n": 21,
+    "t": 12.4,
+    "type": "review_catch",
+    "agent": "reviewer",
+    "piece": "blog",
+    "problem": "not_supported",
+    "detail": "Integrated app metrics such as heart‑rate variability, stress scores and mood check‑ins let individuals see both physical and mental gains, a capability highlighted by Fitbit and Apple Watch platforms"
+  },
+  {
+    "n": 22,
+    "t": 12.4,
+    "type": "review_catch",
+    "agent": "reviewer",
+    "piece": "post2",
+    "problem": "not_supported",
+    "detail": "Integrated metrics from wearables reveal real mental and physical gains"
+  },
+  {
+    "n": 23,
+    "t": 12.4,
+    "type": "handoff",
+    "from": "reviewer",
+    "to": "writer",
+    "detail": "3 catch(es) to fix"
+  },
+  {
+    "n": 24,
+    "t": 37.3,
+    "type": "llm_call",
+    "agent": "writer",
+    "model": "openai/gpt-oss-120b",
+    "tokensIn": 1694,
+    "tokensOut": 1620,
+    "seconds": 25
+  },
+  {
+    "n": 25,
+    "t": 37.3,
+    "type": "revision",
+    "agent": "writer",
+    "detail": "Revised pack received"
+  },
+  {
+    "n": 26,
+    "t": 37.3,
+    "type": "check",
+    "agent": "code check",
+    "detail": "After the revision: no claim without a source is left"
+  },
+  {
+    "n": 27,
+    "t": 37.3,
+    "type": "done",
+    "agent": "pipeline",
+    "detail": "Pack ready. 3 catch(es), 1 fixed, 2 still open."
+  }
+]
